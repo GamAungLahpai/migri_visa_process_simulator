@@ -193,13 +193,13 @@ Team reviews → merge into main.
 
 ## 👥 Team Members
 
-Sandip Ranjit – Project Manager + code + test + documentation
+Sandip Ranjit – Project Manager + Fullstack + UnitTesting + documentation
 
-Dinal Maha Vidanelage – Code + test + documentation
+Dinal Maha Vidanelage – Fullstack + UnitTesting + documentation
 
-Sailesh Karki – Code + test + documentation
+Sailesh Karki – FullStack + UnitTesting + documentation
 
-Twe He Gam Aung – Code + test + documentation
+Twe He Gam Aung – FullStack + UnitTesting + documentation
 
 ---
 
